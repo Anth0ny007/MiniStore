@@ -547,3 +547,98 @@ button {
     width: 110px;
     height: 110px;
 }
+
+
+/* =========================
+   FORMULARIO DE PEDIDOS
+========================= */
+
+#order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--dark);
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--background);
+    color: var(--text);
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.order-notice {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 15px;
+    color: #1e40af;
+    font-size: 14px;
+}
+
+#submit-order {
+    width: 100%;
+}
+
+#submit-order:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================
+   MENSAJES DEL PEDIDO
+========================= */
+
+.order-message {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.order-message.success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.order-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+@media (max-width: 768px) {
+
+    .order-panel {
+        padding: 15px;
+    }
+
+}
