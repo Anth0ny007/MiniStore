@@ -67,3 +67,8 @@ const products = [
         description: "Disfruta tu música en cualquier lugar."
     }
 ];
+
+// Permitir utilizar el catálogo desde Node.js
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = products;
+}
