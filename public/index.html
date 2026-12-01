@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="MiniStore, tu tienda virtual.">
+
+    <title>MiniStore | Tu tienda virtual</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">
+                🛍️ Mini<span>Store</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+
+                <a href="#carrito" class="cart-button">
+                    🛒 Carrito (<span id="cart-count">0</span>)
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Banner principal -->
+        <section id="inicio" class="hero">
+
+            <div class="container hero-content">
+
+                <span class="hero-label">
+                    TU TIENDA VIRTUAL
+                </span>
+
+                <h1>Encuentra todo lo que necesitas</h1>
+
+                <p>
+                    Descubre nuestros productos y disfruta
+                    de una experiencia de compra sencilla.
+                </p>
+
+                <a href="#productos" class="btn btn-light">
+                    Explorar productos
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Catálogo de productos -->
+        <section id="productos" class="section container">
+
+            <div class="section-heading">
+                <h2>Nuestros productos</h2>
+                <p>Encuentra los productos ideales para ti.</p>
+            </div>
+
+            <!-- Filtros por categoría -->
+            <div id="category-filters" class="filters">
+
+                <button type="button" class="filter-btn active"
+                        data-category="todos">
+                    Todos
+                </button>
+
+                <button type="button" class="filter-btn"
+                        data-category="tecnologia">
+                    Tecnología
+                </button>
+
+                <button type="button" class="filter-btn"
+                        data-category="accesorios">
+                    Accesorios
+                </button>
+
+                <button type="button" class="filter-btn"
+                        data-category="hogar">
+                    Hogar
+                </button>
+
+            </div>
+
+            <!-- Productos generados con JavaScript -->
+            <div id="product-list" class="product-grid">
+
+                <p class="empty-message">
+                    Próximamente nuestros productos.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Carrito de compras -->
+        <section id="carrito" class="section container">
+
+            <div class="section-heading">
+                <h2>Carrito de compras</h2>
+                <p>Revisa los productos de tu pedido.</p>
+            </div>
+
+            <div class="cart-panel">
+
+                <div id="cart-items">
+
+                    <p class="empty-message">
+                        Tu carrito está vacío.
+                    </p>
+
+                </div>
+
+                <div class="cart-summary">
+
+                    <h3>
+                        Total:
+                        <span id="cart-total">RD$0.00</span>
+                    </h3>
+
+                    <a href="#pedido" class="btn btn-primary">
+                        Continuar pedido
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sección de pedidos -->
+        <section id="pedido" class="section container">
+
+            <div class="section-heading">
+                <h2>Finalizar pedido</h2>
+                <p>Completa tus datos para simular tu compra.</p>
+            </div>
+
+
+            <div id="order-container" class="order-panel">
+
+                <form id="order-form">
+
+                    <div class="form-group">
+
+                        <label for="customer-name">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            placeholder="Introduce tu nombre"
+                            minlength="3"
+                            maxlength="100"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            placeholder="cliente@example.com"
+                            maxlength="254"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customer-address">
+                            Dirección de entrega
+                        </label>
+
+                        <textarea
+                            id="customer-address"
+                            placeholder="Introduce tu dirección"
+                            rows="4"
+                            minlength="5"
+                            maxlength="250"
+                            autocomplete="street-address"
+                            required></textarea>
+
+                    </div>
+
+                    <div class="order-notice">
+
+                        <p>
+                            Este pedido es una simulación académica.
+                            No se realizará ningún cobro ni envío.
+                            Utiliza datos ficticios.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="submit-order"
+                        class="btn btn-primary">
+
+                        Confirmar pedido
+
+                    </button>
+
+                </form>
+
+                <div
+                    id="order-message"
+                    class="order-message"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>© 2026 MiniStore. Proyecto académico.</p>
+
+            <p>Desarrollado con HTML, CSS, JavaScript y Node.js.</p>
+
+        </div>
+
+    </footer>
+    
+    <!-- Archivos JavaScript -->
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/order.js"></script>
+
+</body>
+</html>
