@@ -63,7 +63,16 @@ function renderProducts(productArray) {
 
         productCard.innerHTML = `
             <div class="product-image">
-                ${product.image}
+
+                <svg role="img"
+                    aria-label="${product.name}"
+                    viewBox="0 0 100 100">
+
+                    <use href="images/products.svg#product-${product.id}">
+                    </use>
+
+                </svg>
+
             </div>
 
             <div class="product-info">
