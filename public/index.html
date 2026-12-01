@@ -146,13 +146,92 @@
                 <p>Completa tus datos para simular tu compra.</p>
             </div>
 
+
             <div id="order-container" class="order-panel">
 
-                <p class="empty-message">
-                    Formulario de pedido próximamente.
-                </p>
+                <form id="order-form">
+
+                    <div class="form-group">
+
+                        <label for="customer-name">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            placeholder="Introduce tu nombre"
+                            minlength="3"
+                            maxlength="100"
+                            autocomplete="name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="customer-email"
+                            placeholder="cliente@example.com"
+                            maxlength="254"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="customer-address">
+                            Dirección de entrega
+                        </label>
+
+                        <textarea
+                            id="customer-address"
+                            placeholder="Introduce tu dirección"
+                            rows="4"
+                            minlength="5"
+                            maxlength="250"
+                            autocomplete="street-address"
+                            required></textarea>
+
+                    </div>
+
+                    <div class="order-notice">
+
+                        <p>
+                            Este pedido es una simulación académica.
+                            No se realizará ningún cobro ni envío.
+                            Utiliza datos ficticios.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="submit-order"
+                        class="btn btn-primary">
+
+                        Confirmar pedido
+
+                    </button>
+
+                </form>
+
+                <div
+                    id="order-message"
+                    class="order-message"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+                </div>
 
             </div>
+
 
         </section>
 
@@ -175,6 +254,7 @@
     <script src="js/products.js"></script>
     <script src="js/app.js"></script>
     <script src="js/cart.js"></script>
+    <script src="js/order.js"></script>
 
 </body>
 </html>
