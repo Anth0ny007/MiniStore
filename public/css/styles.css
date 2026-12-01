@@ -411,3 +411,139 @@ button {
     }
 
 }
+
+/* =========================
+   PRODUCTOS DEL CARRITO
+========================= */
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 75px 1fr auto auto auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-product-image {
+    width: 75px;
+    height: 75px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+.cart-product-info h3 {
+    color: var(--dark);
+    font-size: 17px;
+}
+
+.cart-product-info p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   CONTROL DE CANTIDADES
+========================= */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-controls span {
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.quantity-btn {
+    width: 35px;
+    height: 35px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--background);
+    color: var(--dark);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.quantity-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.cart-subtotal {
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+/* =========================
+   ELIMINAR PRODUCTO
+========================= */
+
+.remove-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.remove-btn:hover {
+    background: #dc2626;
+    color: var(--white);
+}
+
+/* =========================
+   CARRITO RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .cart-item {
+        grid-template-columns: 60px 1fr;
+        gap: 12px;
+    }
+
+    .cart-product-image {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+
+    .quantity-controls {
+        grid-column: 2;
+    }
+
+    .cart-subtotal {
+        grid-column: 2;
+    }
+
+    .remove-btn {
+        grid-column: 2;
+        justify-self: start;
+    }
+
+    .cart-panel {
+        padding: 15px;
+    }
+
+}
+
+.product-image svg {
+    width: 110px;
+    height: 110px;
+}
