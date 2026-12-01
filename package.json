@@ -4,7 +4,7 @@
   "description": "Tienda virtual académica utilizando Scrum, Node.js, Express, GitHub Actions y Azure App Service.",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test",
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
@@ -26,5 +26,8 @@
   "engines": {
     "node": "22.x"
   },
-  "private": true
+  "private": true,
+  "script": {
+    "test": "node --test"
+  }
 }
