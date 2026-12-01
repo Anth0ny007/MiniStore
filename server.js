@@ -176,10 +176,17 @@ app.post('/api/orders', (req, res) => {
 // INICIAR SERVIDOR
 // =============================
 
-app.listen(PORT, '0.0.0.0', () => {
+if (require.main === module) {
 
-    console.log(
-        `MiniStore ejecutándose en el puerto ${PORT}`
-    );
+    app.listen(PORT, '0.0.0.0', () => {
 
-});
+        console.log(
+            `MiniStore ejecutándose en el puerto ${PORT}`
+        );
+
+    });
+
+}
+
+// Exportar la aplicación para las pruebas
+module.exports = app;
